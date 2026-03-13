@@ -1,0 +1,2 @@
+# Manual-de-Instrucao-LaTex
+ Manual de instrução desenvolvido para o projeto de extensão em robótica do curso de Engenharia Elétrica. O material foi criado para auxiliar em uma aula prática ministrada por mim, voltada à construção de um semáforo utilizando uma placa protoboard e Arduino.  O documento foi estruturado para orientar a montagem e o desenvolvimento da atividade prática. Todo o conteúdo e o código do manual foram criados e ajustados manualmente utilizando a linguagem LaTeX.
